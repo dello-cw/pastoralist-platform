@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Logs
+logs/*.log
+
+# Uploads
+uploads/livestock/*
+uploads/listings/*
+uploads/feeds/*
+uploads/profiles/*
+!uploads/*/.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
